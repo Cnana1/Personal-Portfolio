@@ -1,2 +1,2 @@
 # Personal-Portfolio
-This is my personal webpage with upcoming ideas and a showcase of past projects
+This is my personal webpage with project ideas and a showcase of past projects
