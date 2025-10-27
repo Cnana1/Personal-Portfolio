@@ -1,20 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CWN | Portfolio</title>
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-YPZV91WDGE"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
-
     gtag('config', 'G-YPZV91WDGE');
   </script>
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" href="img/html_CWN_Logo.png">
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="img/html_CWN_Logo.png" />
+
   <script>
     function sayHello() {
       alert("Did I cook chat?");
@@ -22,113 +24,203 @@
   </script>
 </head>
 
-<body onload="openTab(null, 'Home')">
-
+<body>
   <!-- Header and Tabs -->
-  <div class="tabs" style="display: flex; align-items: center; justify-content: space-between;">
-    <header style="margin-left: 20px;">
-      <h1 style="margin: 0;">Caleb-Wesley Nana</h1>
-      <p style="margin: 0; font-size: 0.9em; color: #ff6600;">
-        Building apps, creating experiences, exploring ideas
-      </p>
+  <div class="tabs">
+    <header class="header-section">
+      <h1>Caleb-Wesley Nana</h1>
+      <p class="subtitle">Building apps, creating experiences, exploring ideas</p>
     </header>
 
-    <nav style="margin-right: 20px;">
-      <button class="tab-link active" onclick="openTab(event, 'Home')">Home</button>
-      <button class="tab-link" onclick="openTab(event, 'Info')">Startup</button>
-      <button class="tab-link" onclick="openTab(event, 'Projects')">Projects</button>
+    <nav class="tab-nav">
+      <button class="tab-link active" onclick="openTab(event, 'Home')">🏠Home</button>
+      <button class="tab-link" onclick="openTab(event, 'Info')">💡Startup</button>
+      <button class="tab-link" onclick="openTab(event, 'Projects')">💻Projects</button>
     </nav>
   </div>
 
-  <!-- Home Tab Content -->
-  <div id="Home" class="tab-content" style="text-align: left; padding: 20px;">
-    <!-- Profile Picture and Social Links -->
-    <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 30px; flex-wrap: wrap; justify-content: center;">
-      <img src="img/Linkedin_pfp.jpg" alt="Pfp" width="100" style="border-radius: 50%; flex-shrink: 0; margin-top: 78px; margin-left: 20px;">
+  <!-- Home Tab -->
+  <div id="Home" class="tab-content home-content">
+    <div class="profile-section">
+      <img src="img/Linkedin_pfp.jpg" alt="Profile Picture" class="profile-pic" />
 
-      <div style="display: inline-flex; flex-direction: row; gap: 10px; flex-wrap: wrap;">
-        <!-- LinkedIn -->
+      <div class="social-links">
         <a class="box-link" href="https://www.linkedin.com/in/caleb-wesley-nana-36961a1b3/">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
-            <rect width="4" height="12" x="2" y="9"/>
-            <circle cx="4" cy="4" r="2"/>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" 
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect width="4" height="12" x="2" y="9" />
+            <circle cx="4" cy="4" r="2" />
           </svg> LinkedIn
         </a>
 
-        <!-- GitHub -->
         <a class="box-link" href="https://github.com/Cnana1">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
-            <path d="M9 18c-4.51 2-5-2-7-2"/>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" 
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+            <path d="M9 18c-4.51 2-5-2-7-2" />
           </svg> GitHub
         </a>
 
-        <!-- Instagram -->
         <a class="box-link" href="https://www.instagram.com/calebncaleb_inc/">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" 
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
           </svg> Instagram
         </a>
 
-        <!-- TikTok -->
         <a class="box-link" href="https://www.tiktok.com/@caleb_n_caleb">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-            <path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z"/>
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" 
+            viewBox="0 0 16 16">
+            <path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" />
           </svg> TikTok
         </a>
 
-        <!-- Email -->
         <a class="box-link" href="https://forms.gle/ZaSeyoRqwLZnXQUeA" target="_blank">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/>
-            <rect x="2" y="4" width="20" height="16" rx="2"/>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" 
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+            <rect x="2" y="4" width="20" height="16" rx="2" />
           </svg> Email
         </a>
       </div>
     </div>
 
-    <!-- About Me -->
-    <div>
-      <h1 style="text-align: center;">About Me</h1>
-      <p style="margin-left: 100px; margin-right: 100px;">
-        I’m passionate about computer science and love using it as a way to get creative, tackle challenges, and uncover insights that actually make a difference. Outside of coding, I enjoy content creation—experimenting with new ways to express ideas and share experiences with others.
+    <div class="about-section">
+      <h1>About Me</h1>
+      <p>
+        I’m passionate about computer science and love using it as a way to get creative, tackle challenges, and uncover insights that actually make a difference. 
+        Outside of coding, I enjoy content creation—experimenting with new ways to express ideas and share experiences with others.
         <br><br>
-       Sports and competition have always been a big part of my life. I’ve wrestled, played soccer, joined hackathons, and been part of team-based activities like marching band, concert band, and chorus. When I’m not competing or collaborating, I stay active by shooting hoops or hitting the gym.
+        Sports and competition have always been a big part of my life. I’ve wrestled, played soccer, joined hackathons, and been part of team-based activities 
+        like marching band, concert band, and chorus. When I’m not competing or collaborating, I stay active by shooting hoops or hitting the gym.
         <br><br>
-       I’m fascinated by culture and love exploring it in every form—traveling, meeting new people, experimenting with fashion, or tasting dishes from around the world. Every new experience, from trying a local delicacy to practicing my French, is a chance to grow and see the world from a fresh perspective.
+        I’m fascinated by culture and love exploring it in every form—traveling, meeting new people, experimenting with fashion, or tasting dishes from around 
+        the world. Every new experience, from trying a local delicacy to practicing my French, is a chance to grow and see the world from a fresh perspective.
       </p>
 
-      <h1 style="text-align: center;"></h1>
-      <!--Include some images and brief descriptions of highlights-->
-      <h1 style="text-align: center;">Snapshots of Life</h1>
-      <p style="margin-left: 100px; margin-right: 100px;"></p>
+      <!-- Snapshots of Life Section -->
+      <div class="snapshots-section">
+        <h1>Snapshots of Life</h1>
+        <p>
+          A quick glimpse into some of the moments that shaped who I am today—through performances, adventures, and experiences that mean the most.
+        </p>
+
+        <!-- Tab Navigation -->
+        <div class="tabs">
+          <button class="tab" data-tab="successes">🏆Defining Moments</button>
+          <button class="tab" data-tab="performances">✨Performances</button>
+          <button class="tab" data-tab="experiences">💫Experiences</button>
+        </div>
+
+        <!-- Tab Content -->
+        <div class="tab-content" id="successes">
+          <div class="gallery">
+            <iframe
+              src="https://www.youtube.com/embed/NVEoxD-fNSg"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+            <iframe class="gallery" width="640" height="360" 
+              src="https://www.youtube.com/embed/sP-i2PKXzpc" 
+              title="YouTube video player" frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen>
+            </iframe>
+            <iframe
+              src="https://www.youtube.com/embed/qDIfJrU_B2o"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+            <img src="img/IMG_0430.JPG" alt="Wrestling" />
+            <img src="img/IMG_1624.PNG" alt="Band Pic" />
+            <img src="img/IMG_2838.jpg" alt="Band Champ" />
+            <img src="img/IMG_0917.PNG" alt="Band champs" />
+            <img src="img/success.jpg" alt="Grad" />
+           
+           
+          </div>
+        </div>
+
+        <div class="tab-content" id="performances">
+          <div class="gallery">
+            <iframe
+              src="https://www.youtube.com/embed/Dv9N-JKkcgc"
+              title="YouTube Shorts video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+            <img src="img/IMG_4293.JPG" alt="Scholar"/>
+            <iframe
+              src="https://www.youtube.com/embed/um9_mc7wYcg"
+              title="YouTube Shorts video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+            <img src="img/IMG_4469.jpg" alt="On set for TV show"/>
+            <img src="img/IMG_0552.JPG" alt="pitch" />
+          </div>
+        </div>
+
+        <div class="tab-content" id="experiences">
+          <div class="gallery">
+             <iframe
+              src="https://www.youtube.com/embed/PLzLyIspCPs"
+              title="YouTube Shorts video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+            <img src="img/IMG_4611.jpg" alt="Traveling" />
+            <img src="img/IMG_4608.jpg" alt="New city adventure" />
+            <img src="img/IMG_7664.jpg" alt="Cultural experience" />
+            <img src="img/IMG_0100.JPG" alt="Bamileke" />
+            <img src="img/experience1.jpg" alt="Zoo" />
+            <img src="img/IMG_9143.jpg" alt="Cultural experience" />
+            <iframe
+              src="https://www.youtube.com/embed/freQJ6glbyE"
+              title="YouTube Shorts video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- Startup Tab Content -->
-  <div id="Info" class="tab-content">
-    <img src="img/ChimeIn_Logo.png" alt="ChimeIn Logo" style="width: 100px; height: 100px; display: block; justify-content: center; margin: auto; margin-top: 80px;">
+  <!-- Startup Tab -->
+  <div id="Info" class="tab-content startup-content">
+    <img src="img/ChimeIn_Logo.png" alt="ChimeIn Logo" class="chimein-logo" />
     <p>ChimeIn is a cross-platform social polling application (Web, iOS, Android) that makes it easy to create, share, and engage with polls in real time.</p>
 
     <h3>Interested in learning more?</h3>
     <p>Fill out the form below and we'll get back to you with more information!</p>
 
-    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfSBYkZdbYmPU1eqFCFOyd8_IZusYZJMZ4k9INPGIXC7MSHBA/viewform?usp=header" 
-      width="100%" height="600" frameborder="0" marginheight="0" marginwidth="0">
-      Loading…
+    <iframe 
+      src="https://docs.google.com/forms/d/e/1FAIpQLSfSBYkZdbYmPU1eqFCFOyd8_IZusYZJMZ4k9INPGIXC7MSHBA/viewform?usp=header"
+      class="info-form"
+      frameborder="0">
     </iframe>
   </div>
 
-  <!-- Projects Tab Content -->
-  <div id="Projects" class="tab-content">
-    <p>Coming soon!</p>
+  <!-- Projects Tab -->
+  <div id="Projects" class="tab-content projects-content">
+    <iframe src="Arithmetic_Game.html" width="100%" height="700" style="border:none;"></iframe>
   </div>
 
-  <!-- Scripts -->
+  <!-- Link to JS -->
   <script src="script.js"></script>
+
 
 </body>
 </html>
